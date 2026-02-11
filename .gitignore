@@ -1,0 +1,11 @@
+# gitignore
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+database/budget.db
+outputs/
+*.xlsx
+*.pdf
+.DS_Store

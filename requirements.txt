@@ -1,0 +1,19 @@
+# Şirket İçi Bütçe Planlama ve Sapma Analizi Sistemi
+# Python >= 3.9
+
+# Veri analizi
+pandas>=2.0.0
+numpy>=1.24.0
+
+# İstatistik
+scipy>=1.10.0
+
+# Dashboard
+streamlit>=1.30.0
+plotly>=5.18.0
+
+# Veritabanı
+# SQLite3 Python ile birlikte gelir, ek paket gerekmez
+
+# Excel rapor üretimi
+openpyxl>=3.1.0

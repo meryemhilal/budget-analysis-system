@@ -1,0 +1,7 @@
+﻿id,name,manager,cost_center,headcount
+1,Satış,Ahmet Yılmaz,CC-100,45
+2,Pazarlama,Elif Demir,CC-200,20
+3,İnsan Kaynakları,Mehmet Kaya,CC-300,12
+4,IT,Zeynep Arslan,CC-400,30
+5,Operasyon,Can Öztürk,CC-500,55
+6,Ar-Ge,Ayşe Çelik,CC-600,25

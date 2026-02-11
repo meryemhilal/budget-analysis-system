@@ -1,0 +1,11 @@
+﻿id,name,type,parent
+1,Personel Giderleri (Maaş),Sabit,Personel Giderleri
+2,Personel Giderleri (Prim),Değişken,Personel Giderleri
+3,Personel Giderleri (SGK),Sabit,Personel Giderleri
+4,Operasyonel Giderler (Kira),Sabit,Operasyonel Giderler
+5,Operasyonel Giderler (Enerji),Değişken,Operasyonel Giderler
+6,Operasyonel Giderler (Ulaşım),Değişken,Operasyonel Giderler
+7,Pazarlama ve Reklam,Değişken,Pazarlama
+8,Teknoloji ve Yazılım,Sabit,Teknoloji
+9,Eğitim ve Danışmanlık,Değişken,Eğitim
+10,Seyahat ve Temsil,Değişken,Seyahat
